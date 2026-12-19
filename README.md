@@ -1,3 +1,3 @@
-# this where i learn programming languages and do some stuff learn more about system programming stuff
+## giving up on AI slop coding and refreshing my clang knowlaged and using AI as tool not fully depading on that.
 
-## learning roadmap
+! this is my playground where i do probely when i learn languages. starting form refreshing my C knowlaged.
