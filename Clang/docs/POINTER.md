@@ -17,3 +17,7 @@ Am I correct ?? Yeah i was correct
 
 > [!IMPORTANT]
 > Currently doesn't have that much knowlaged to explain that.
+
+## some syntax
+
+Arrow operator -> [p -> x] use to access fields inside in struct. Same as [(*p).x]
