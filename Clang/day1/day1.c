@@ -57,7 +57,7 @@ int main(void)
       index++;
     } else if (count_arry[0] > count){
       if (count_arry[1] < count) {
-        count_arry[1] = count_arry[1];
+        count_arry[2] = count_arry[1];
         common_id[2] = common_id[1];
         count_arry[1] = count;
         common_id[1] = number1;
