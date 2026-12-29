@@ -32,3 +32,5 @@ After that all there are multiply and got a final answer.
 First create a text file for the number and first read and see the output.
 After that we can store the output into array and print the values using a for loop.
 Now we need to find a way to find the most common ID in the array.
+
+idk how to explain the steps i just did them by thinking and forgot to documented in here. ik ik it my bad. i will try to explain them later.
