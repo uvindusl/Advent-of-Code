@@ -15,7 +15,7 @@ int main(void)
   int index = 0;
 
   // open the text file in read mode.
-  fp = fopen("numbers2.txt", "r");
+  fp = fopen("numbers.txt", "r");
   if (fp == NULL) {
     printf("File not found\n");
     return 1;
@@ -67,8 +67,6 @@ int main(void)
       } else if (count_arry[2] < count) {
         count_arry[2] = count;
         common_id[2] = number1;
-      } else {
-        continue;
       }
     } else if (count_arry[0] < count){
       count_arry[2] = count_arry[1];
@@ -80,23 +78,21 @@ int main(void)
     }
 
     // find the least common IDs.
-    printf("number %d count %d\n", number1, count);
+    printf("least number %d count %d\n", number1, count);
     if (least_id[0] == 0){
       least_id[0] = number1;
       count_arry2[0] = count;
-    } else if (count_arry2[0] < count) {
-      if (count_arry2[1] > count) {
+    } else if (count_arry2[0] <= count) {
+      if (count_arry2[1] >= count) {
         count_arry2[2] = count_arry2[1];
         least_id[2] = least_id[1];
         count_arry2[1] = count;
         least_id[1] = number1;
-      } else if (count_arry2[2] > count) {
+      } else if (count_arry2[2] >= count) {
         count_arry2[2] = count;
         least_id[2] = number1;
-      } else {
-        continue;
       }
-    }else if (count_arry2[0] > count) {
+    }else if (count_arry2[0] >= count) {
       count_arry2[2] = count_arry2[1];
       least_id[2] = least_id[1];
       count_arry2[1] = count_arry2[0];
@@ -115,5 +111,8 @@ int main(void)
   int final = common_id[0] * common_id[1] * common_id[2];
   printf("Final Answer %d\n", final);
   
+  int final2 = least_id[0] * least_id[1] * least_id[2];
+  printf("Final Answer2 %d\n", final2);
+
   return 0;
 }
