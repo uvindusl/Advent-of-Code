@@ -8,7 +8,9 @@ int main(void)
   int number;
   int i = 0;
   int common_id[4] = {0};
+  int least_id[4] = {0};
   int count_arry[4] = {0};
+  int count_arry2[4] = {0};
   int count = 1;
   int index = 0;
 
@@ -51,6 +53,7 @@ int main(void)
 
     }
 
+    // find the most common IDs
     if (index == 0){
       common_id[index] = number1;
       count_arry[index] = count;
@@ -76,10 +79,35 @@ int main(void)
       common_id[0] = number1;
     }
 
+    // find the least common IDs.
+    if (least_id[0] == 0){
+      least_id[0] = number1;
+      count_arry2[0] = count;
+    } else if (count_arry2[0] < count) {
+      if (count_arry2[1] > count) {
+        count_arry2[2] = count_arry2[1];
+        least_id[2] = least_id[1];
+        count_arry2[1] = count;
+        least_id[1] = number1;
+      } else if (count_arry2[2] > count) {
+        count_arry2[2] = count;
+        least_id[2] = number1;
+      } else if (count_arry2[0] > count) {
+        count_arry2[2] = count_arry2[1];
+        least_id[2] = least_id[1];
+        count_arry2[1] = count_arry2[0];
+        least_id[1] = least_id[0];
+        count_arry2[0] = count;
+        least_id[0] = number1;
+      }
+    }
   }
 
   for (int i = 0; i < 3; i++)
     printf("%d\n", common_id[i]);
+
+  for (int i = 0; i < 3; i++)
+    printf("%d\n", least_id[i]);
 
   int final = common_id[0] * common_id[1] * common_id[2];
   printf("Final Answer %d\n", final);
