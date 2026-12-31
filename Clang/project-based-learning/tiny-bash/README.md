@@ -1,0 +1,7 @@
+| stage | what i need to build | time (just to get a idea) |
+| --- | --- | --- |
+| basic cmd runner | Prompt loop, reading input (getline), splitting arguments (strtok), and running commands (fork, execvp, waitpid) | 2–4 hours |
+| built-in commands | Adding exit and cd (chdir in the parent process, since a child process can't change the parent's directory) | 1–2 hours |
+| I/O redirection | Supporting > and < (e.g., ls > out.txt) using open() and dup2() | 3–5 hours |
+| pipes | Supporting cmd1 \| cmd2 (e.g., ls \| grep .c) using pipe() and coordinating two child processes | 4–6 hours |
+| polish (optional) | Handling Ctrl+C with sigaction (so it kills the running command, not your shell) and parsing quoted strings like echo "hello world" | 1–2 days |
