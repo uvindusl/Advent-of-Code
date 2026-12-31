@@ -1,3 +1,6 @@
+This is just something to keep track what i am doing or am i going right path... Generated from AI... 
+
+
 | stage | what i need to build | time (just to get a idea) |
 | --- | --- | --- |
 | basic cmd runner | Prompt loop, reading input (getline), splitting arguments (strtok), and running commands (fork, execvp, waitpid) | 2–4 hours |
